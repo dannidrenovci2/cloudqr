@@ -1,0 +1,10 @@
+# CloudQR Supabase Configuration
+
+# Note: Edge functions are NOT needed for CloudQR v2.0
+# Subdomain routing is handled by Cloudflare Pages Functions
+# This file is kept for future edge function development
+
+[project]
+# Fill in your project ref from the Supabase Dashboard
+# https://supabase.com/dashboard/project/_/settings/general
+ref = "your-project-ref"
